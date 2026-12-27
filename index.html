@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Minha Fatia — Divisão de Despesas, Acordos e Parcelamentos | CRGO Games</title>
+  <meta name="description" content="Divida despesas compartilhadas em segundos e organize acordos e parcelamentos com precisão exata em centavos. 100% offline-first, sem cadastro e com banco criptografado." />
+  <meta name="theme-color" content="#0A2240" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Minha Fatia - Página inicial">
+        <img src="assets/logo.png" alt="Logo Minha Fatia" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <strong>Minha Fatia</strong>
+          <small>por CRGO Games</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="#funcionalidades" data-i18n="nav_features">Funcionalidades</a>
+        <a href="#plus" data-i18n="nav_plus">Minha Fatia+</a>
+        <a href="#faq" data-i18n="nav_faq">FAQ</a>
+        <a href="privacidade.html" data-i18n="nav_privacy">Privacidade</a>
+        <a href="termos.html" data-i18n="nav_terms">Termos</a>
+        <a href="suporte.html" data-i18n="nav_support">Suporte</a>
+      </nav>
+      <div class="header-actions">
+        <label class="sr-only" for="lang-select">Idioma</label>
+        <select id="lang-select" class="lang-select" aria-label="Selecionar idioma">
+          <option value="pt">Português (BR)</option>
+          <option value="en">English</option>
+          <option value="es">Español</option>
+          <option value="id">Bahasa Indonesia</option>
+          <option value="de">Deutsch</option>
+        </select>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Apresentação -->
+    <section id="inicio" class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="pill" data-i18n="hero_pill">Offline-first · Sem cadastro · Banco criptografado</span>
+          <h1 data-i18n="hero_title">Divida contas em até 30 segundos e acompanhe acordos sem perder um centavo.</h1>
+          <p class="lead" data-i18n="hero_subtitle">
+            O Minha Fatia organiza despesas de amigos, casais, viagens e famílias — além de acordos e parcelamentos — com cálculo exato em centavos, 16 moedas, 5 idiomas e privacidade total no seu aparelho.
+          </p>
+          <div class="cta-row">
+            <a href="#plus" class="btn btn-primary" data-i18n="cta_benefits">Conhecer benefícios</a>
+            <a href="#funcionalidades" class="btn btn-ghost" data-i18n="cta_features">Ver funcionalidades</a>
+          </div>
+          <p class="hero-note" data-i18n="hero_note">
+            Ferramenta local de cálculo e organização financeira para maiores de 18 anos. Não movimenta dinheiro, não realiza Pix, não concede crédito nem intermedeia pagamentos.
+          </p>
+        </div>
+        <div class="hero-visual">
+          <div class="hero-card">
+            <img src="assets/mascot.png" alt="Mascote Pizza Divertida com Calculadora — Minha Fatia" class="hero-mascot" width="240" height="240" />
+            <div class="hero-stats">
+              <div>
+                <strong>100%</strong>
+                <span data-i18n="stat_exact">Precisão em centavos</span>
+              </div>
+              <div>
+                <strong>16</strong>
+                <span data-i18n="stat_currencies">Moedas</span>
+              </div>
+              <div>
+                <strong>5</strong>
+                <span data-i18n="stat_languages">Idiomas</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Funcionalidades -->
+    <section id="funcionalidades" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="features_title">Tudo que você precisa, funcionando offline</h2>
+          <p data-i18n="features_subtitle">Projetado para clareza, rapidez e segurança real no uso diário em celulares e tablets Android.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <div class="card-badge emerald">01</div>
+            <h3>Divisões rápidas ilimitadas</h3>
+            <p>Divisão igual, proporcional, percentual, por valor fixo ou mista, com múltiplos pagadores, descontos, taxas e conservação garantida de centavos (R$ 100 ÷ 3 = R$ 33,34 + R$ 33,33 + R$ 33,33).</p>
+          </article>
+          <article class="card">
+            <div class="card-badge navy">02</div>
+            <h3>Grupos, saldos e sugestões de acerto</h3>
+            <p>Acompanhe quem deve e quem recebe em viagens, churrascos, casa ou projetos. Sugestões determinísticas reduzem o número de acertos com registro parcial ou integral.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge orange">03</div>
+            <h3>Acordos e parcelamentos</h3>
+            <p>Simule e acompanhe valores negociados a receber ou a pagar, entradas, prazos, juros simples, compostos, Sistema Price, convenção 30/360 ou calendário real, renegociações e encargos opcionais.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge emerald">04</div>
+            <h3>Segurança local 100% gratuita</h3>
+            <p>Banco de dados SQLite criptografado no aparelho, bloqueio por PIN (4 a 8 dígitos), biometria forte, 3 métodos offline de recuperação de PIN e backup manual cifrado com AES-256-GCM.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge navy">05</div>
+            <h3>Lembretes locais inteligentes</h3>
+            <p>12 modalidades de avisos locais (vencimentos, pagamentos, grupos, acordos e backup) com tom Tradicional, Humorístico ou Misto, horário silencioso (21h–8h) e privacidade na tela bloqueada.</p>
+          </article>
+          <article class="card">
+            <div class="card-badge orange">06</div>
+            <h3>16 moedas e 5 idiomas</h3>
+            <p>Português (BR), Inglês, Espanhol, Indonésio e Alemão, com escolha independente da moeda por grupo, divisão ou acordo — respeitando casas decimais sem misturar moedas diferentes.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Minha Fatia+ -->
+    <section id="plus" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <span class="pill emerald-pill">Compra vitalícia · Sem assinatura</span>
+          <h2>Minha Fatia+</h2>
+          <p>Pague uma única vez <strong>R$ 24,90</strong> (no Brasil; preço localizado pela Google Play nos demais países) ou aproveite <strong>7 dias de experiência completa gratuita</strong> sem cartão e sem cobrança automática.</p>
+        </div>
+        <div class="table-wrap">
+          <table class="compare-table">
+            <thead>
+              <tr>
+                <th>Recurso</th>
+                <th>Gratuito</th>
+                <th class="highlight-col">Minha Fatia+</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Divisões rápidas (até 500 participantes)</td>
+                <td>Ilimitadas</td>
+                <td class="highlight-col">Ilimitadas</td>
+              </tr>
+              <tr>
+                <td>Grupos ativos</td>
+                <td>Até 2</td>
+                <td class="highlight-col">Ilimitados</td>
+              </tr>
+              <tr>
+                <td>Participantes por grupo</td>
+                <td>Até 5</td>
+                <td class="highlight-col">Até 500</td>
+              </tr>
+              <tr>
+                <td>Acordos ativos e parcelas</td>
+                <td>1 ativo · até 12 parcelas (simulações ilimitadas)</td>
+                <td class="highlight-col">Ilimitados · sem limite comercial</td>
+              </tr>
+              <tr>
+                <td>Juros compostos, Sistema Price, renegociação e encargos de atraso</td>
+                <td>Simulação livre</td>
+                <td class="highlight-col">Completo</td>
+              </tr>
+              <tr>
+                <td>Categorias personalizadas, cores e 6 temas adicionais</td>
+                <td>20 categorias + temas claro/escuro</td>
+                <td class="highlight-col">Ilimitadas + 6 temas + 80 ícones/avatares 3D</td>
+              </tr>
+              <tr>
+                <td>Relatórios com gráficos e exportação PDF/CSV</td>
+                <td>—</td>
+                <td class="highlight-col">Incluído</td>
+              </tr>
+              <tr>
+                <td>Segurança (PIN, biometria, banco criptografado, backup AES-256-GCM)</td>
+                <td>Completo</td>
+                <td class="highlight-col">Completo</td>
+              </tr>
+              <tr>
+                <td>Anúncios</td>
+                <td>Discretos</td>
+                <td class="highlight-col">Sem anúncios</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="small-note">
+          Após o término dos 7 dias gratuitos (ou em caso de reembolso), todos os seus registros, grupos, acordos e personalizações permanecem intactos para consulta e quitação de pendências.
+        </p>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container prose">
+        <h2>Perguntas Frequentes (FAQ)</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>O Minha Fatia precisa de internet ou cadastro para funcionar?</summary>
+            <p>Não. Todas as funcionalidades financeiras — divisões rápidas, grupos, saldos, acordos, relatórios, segurança e backup — funcionam 100% offline e sem cadastro.</p>
+          </details>
+          <details>
+            <summary>O aplicativo faz transferências bancárias, Pix ou cobra clientes automaticamente?</summary>
+            <p>Não. Os pagamentos registrados representam acertos informados localmente por você. Qualquer envio de resumo ou lembrete é sempre iniciado e confirmado manualmente por você.</p>
+          </details>
+          <details>
+            <summary>A experiência gratuita de 7 dias cobra automaticamente depois?</summary>
+            <p>Não. Não exige cartão de crédito e não existe assinatura nem renovação automática. Após 168 horas, o aplicativo volta suavemente para a versão gratuita preservando 100% dos seus dados.</p>
+          </details>
+          <details>
+            <summary>Esqueci meu PIN. Vou perder meus dados?</summary>
+            <p>Não automaticamente. O Minha Fatia oferece 3 métodos offline de recuperação de PIN (biometria forte, credencial de desbloqueio do Android ou código único de 16 caracteres) e o banco criptografado usa chave independente do PIN. Tentativas incorretas nunca apagam seus registros.</p>
+          </details>
+          <details>
+            <summary>Como apagar meus dados ou falar com o suporte?</summary>
+            <p>Você pode apagar definitivamente todos os dados locais em <em>Mais → Privacidade e dados → Apagar todos os dados locais</em> ou consultar as instruções completas na nossa <a href="suporte.html">página de Suporte e Exclusão de Dados</a>.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- Documentação Legal e Suporte -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>Transparência, Privacidade e Suporte</h2>
+          <p>Consulte os documentos oficiais do aplicativo ou entre em contato diretamente com a equipe da CRGO Games.</p>
+        </div>
+        <div class="cards-grid">
+          <article class="card">
+            <h3>Política de Privacidade</h3>
+            <p>Detalhes sobre armazenamento local criptografado, Google Play Billing, Google AdMob/UMP, permissões mínimas e direitos garantidos pela LGPD.</p>
+            <p style="margin-top:14px"><a class="btn btn-outline" href="privacidade.html">Ler Política de Privacidade</a></p>
+          </article>
+          <article class="card">
+            <h3>Termos de Uso</h3>
+            <p>Finalidade organizacional do aplicativo, natureza dos cálculos financeiros e de juros, licença vitalícia do Minha Fatia+ e preservação dos direitos do consumidor.</p>
+            <p style="margin-top:14px"><a class="btn btn-outline" href="termos.html">Ler Termos de Uso</a></p>
+          </article>
+          <article class="card">
+            <h3>Suporte e Exclusão de Dados</h3>
+            <p>Passo a passo para exclusão definitiva de dados, transferência por backup criptografado e atendimento via <a href="mailto:antijuruna@gmail.com">antijuruna@gmail.com</a> (até 5 dias úteis).</p>
+            <p style="margin-top:14px"><a class="btn btn-primary" href="suporte.html">Acessar Suporte</a></p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Minha Fatia</strong> · <strong>CRGO Games</strong> · Responsável: Caio Renato Gomes de Oliveira (CPF ***.059.917-**) · Maricá/RJ
+      </div>
+      <div class="footer-links">
+        <a href="privacidade.html">Privacidade</a>
+        <a href="termos.html">Termos</a>
+        <a href="suporte.html">Suporte e Exclusão</a>
+        <a href="mailto:antijuruna@gmail.com">antijuruna@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
