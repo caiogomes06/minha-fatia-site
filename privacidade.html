@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Política de Privacidade — Minha Fatia | CRGO Games</title>
+  <meta name="description" content="Política de Privacidade oficial do aplicativo Minha Fatia (CRGO Games). Armazenamento local criptografado, LGPD, Google Play Billing e Google AdMob/UMP." />
+  <meta name="theme-color" content="#0A2240" />
+  <link rel="icon" type="image/png" href="assets/logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.png" alt="Logo Minha Fatia" class="brand-logo" width="40" height="40" />
+        <span class="brand-text">
+          <strong>Minha Fatia</strong>
+          <small>por CRGO Games</small>
+        </span>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="privacidade.html"><strong>Privacidade</strong></a>
+        <a href="termos.html">Termos de Uso</a>
+        <a href="suporte.html">Suporte e Exclusão</a>
+      </nav>
+      <div class="header-actions">
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Alternar tema">◐</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container prose">
+        <span class="pill emerald-pill">Última atualização: 27/12/2026</span>
+        <h1>Política de Privacidade — Minha Fatia</h1>
+        <p class="meta">
+          <strong>Aplicativo:</strong> Minha Fatia (<code>com.crgogames.minha_fatia</code>)<br />
+          <strong>Desenvolvedora comercial:</strong> CRGO Games<br />
+          <strong>Responsável / Controlador de dados:</strong> Caio Renato Gomes de Oliveira · CPF público <code>***.059.917-**</code><br />
+          <strong>Localidade:</strong> Maricá, Rio de Janeiro — Brasil <em>(endereço comercial inexistente)</em><br />
+          <strong>Suporte e Encarregado (LGPD):</strong> <a href="mailto:antijuruna@gmail.com">antijuruna@gmail.com</a> (resposta em até 5 dias úteis)<br />
+          <strong>Público-alvo:</strong> Maiores de 18 anos
+        </p>
+
+        <h2>1. Arquitetura offline-first e armazenamento 100% local</h2>
+        <p>O <strong>Minha Fatia</strong> foi concebido para operar com privacidade desde a origem:</p>
+        <ul>
+          <li><strong>Sem cadastro e sem login:</strong> não solicitamos conta, senha em servidor, CPF, telefone ou acesso aos seus contatos.</li>
+          <li><strong>Sem servidor próprio de dados financeiros:</strong> despesas, divisões rápidas, grupos, participantes, acordos, parcelamentos, históricos, categorias e preferências permanecem exclusivamente no seu aparelho.</li>
+          <li><strong>Sem movimentação financeira:</strong> o aplicativo não realiza Pix, transferências bancárias, empréstimos ou cobranças automáticas. Os pagamentos registrados são anotações locais informadas por você.</li>
+          <li><strong>Criptografia local:</strong> o banco de dados local utiliza <code>SQLite3 Multiple Ciphers</code> com chave protegida no <em>Android Keystore</em>. Backups exportados manualmente utilizam criptografia autenticada <strong>AES-256-GCM</strong> com senha definida exclusivamente por você.</li>
+        </ul>
+
+        <h2>2. Dados armazenados exclusivamente no seu dispositivo</h2>
+        <ul>
+          <li>Nomes de grupos, nomes de participantes, ícones e avatares escolhidos;</li>
+          <li>Descrições, valores, moedas, datas, categorias e métodos de divisão de despesas;</li>
+          <li>Acordos e parcelamentos (títulos, clientes/responsáveis, valores, entradas, prazos, juros, encargos e pagamentos registrados);</li>
+          <li>Preferências visuais (tema, idioma, moeda padrão, ocultação de saldos e lembretes locais);</li>
+          <li>Configurações locais de segurança (hash PBKDF2-HMAC-SHA256 do PIN e do código único de recuperação — nunca em texto puro).</li>
+        </ul>
+        <p><strong>A CRGO Games e o responsável não têm acesso a nenhum desses registros.</strong></p>
+
+        <h2>3. Serviços de terceiros (publicidade, compras e diagnóstico)</h2>
+        <p>O aplicativo utiliza integrações oficiais do Google com isolamento total dos seus registros financeiros:</p>
+        <ul>
+          <li><strong>Google Play Billing:</strong> processa a compra única vitalícia do <em>Minha Fatia+</em> (<code>minha_fatia_plus_lifetime</code>) e a restauração da licença vinculada à sua conta Google Play. Nenhum nome de participante ou valor das suas despesas é enviado.</li>
+          <li><strong>Google AdMob e Google UMP:</strong> exibem anúncios discretos não personalizados exclusivamente na versão gratuita quando há consentimento aplicável (nativo na Início, banner adaptativo em Grupos, Histórico e Acordos, e intersticial com intervalo mínimo de 180 segundos em primeiro plano apenas em transições naturais). Ficam completamente desativados durante os 7 dias gratuitos, para compradores do Minha Fatia+ e durante todo o teste fechado.</li>
+          <li><strong>Diagnóstico técnico opcional:</strong> quando autorizado explicitamente em <em>Mais → Privacidade e dados</em>, registra apenas categorias técnicas sanitizadas sem nomes, descrições, valores ou saldos.</li>
+        </ul>
+        <p>Políticas oficiais do Google: <a href="https://policies.google.com/privacy" rel="noopener noreferrer" target="_blank">Google Privacy &amp; Terms</a> · <a href="https://policies.google.com/technologies/ads" rel="noopener noreferrer" target="_blank">Google Advertising Policies</a>.</p>
+
+        <h2>4. Permissões mínimas do Android</h2>
+        <ul>
+          <li><code>INTERNET</code> e <code>ACCESS_NETWORK_STATE</code>: usados apenas por Google Play Billing, Google AdMob/UMP (quando elegível e consentido) e links externos abertos por você. Todo o uso financeiro funciona offline.</li>
+          <li><code>POST_NOTIFICATIONS</code> (opcional): lembretes locais de vencimentos, pagamentos, grupos, acordos e backup, com conteúdo privado protegido na tela bloqueada.</li>
+          <li><code>RECEIVE_BOOT_COMPLETED</code>: reagendamento local de lembretes após reinicialização do aparelho.</li>
+          <li><code>USE_BIOMETRIC</code> (opcional): desbloqueio do app e recuperação local do PIN via biometria forte cadastrada no aparelho.</li>
+          <li><strong>Armazenamento via SAF:</strong> backups e exportações PDF/CSV usam o seletor nativo de arquivos do Android, sem permissão ampla de acesso a arquivos.</li>
+        </ul>
+
+        <h2>5. Compartilhamento e exportações manuais</h2>
+        <p>Todo compartilhamento (ex.: WhatsApp), exportação PDF/CSV ou criação de backup é iniciado e confirmado manualmente por você. Arquivos PDF e CSV exportados ficam legíveis para quem tiver acesso ao arquivo; arquivos <code>.mfbackup</code> são criptografados com AES-256-GCM usando sua senha, que não é armazenada nem recuperável pela CRGO Games.</p>
+
+        <h2>6. Público-alvo (18+)</h2>
+        <p>O Minha Fatia é destinado a maiores de 18 anos e não é direcionado a crianças nem coleta intencionalmente dados de menores.</p>
+
+        <h2>7. Direitos do titular (LGPD) e exclusão de dados</h2>
+        <p>Em conformidade com a Lei nº 13.709/2018 (LGPD), você controla seus dados diretamente no aparelho:</p>
+        <ul>
+          <li><strong>Lixeira (30 dias):</strong> itens excluídos podem ser restaurados ou removidos definitivamente em <em>Mais → Lixeira</em>.</li>
+          <li><strong>Exclusão definitiva imediata:</strong> em <em>Mais → Privacidade e dados → Apagar todos os dados locais</em> ou desinstalando o aplicativo.</li>
+          <li><strong>Consentimentos:</strong> revogáveis a qualquer momento em <em>Mais → Privacidade e dados</em> (incluindo opções de privacidade do Google UMP quando aplicáveis).</li>
+        </ul>
+        <p>Veja o guia completo na página de <a href="suporte.html">Suporte e Exclusão de Dados</a> ou escreva para <a href="mailto:antijuruna@gmail.com">antijuruna@gmail.com</a> (prazo de resposta: até 5 dias úteis).</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Minha Fatia</strong> · <strong>CRGO Games</strong> · Caio Renato Gomes de Oliveira (CPF ***.059.917-**) · Maricá/RJ
+      </div>
+      <div class="footer-links">
+        <a href="index.html">Início</a>
+        <a href="termos.html">Termos</a>
+        <a href="suporte.html">Suporte e Exclusão</a>
+        <a href="mailto:antijuruna@gmail.com">antijuruna@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
